@@ -1,0 +1,86 @@
+[
+  {
+    "time": "2026-04-14 17:15:39.740049",
+    "images": [
+      "static/uploads/171539_H\u00ecnh \u1ea3nh 22.jpeg"
+    ],
+    "results": [
+      [
+        {
+          "pill_code": "53489",
+          "full_label": "156.jpg",
+          "score": 58.15,
+          "image_path": "/static/database/53489.jpg"
+        },
+        {
+          "pill_code": "93",
+          "full_label": "323.jpg",
+          "score": 51.77,
+          "image_path": "/static/database/93.jpg"
+        },
+        {
+          "pill_code": "17856",
+          "full_label": "17856-1206_0_1.jpg",
+          "score": 50.73,
+          "image_path": "/static/database/17856.jpg"
+        }
+      ]
+    ]
+  },
+  {
+    "time": "2026-04-14 17:17:36.959132",
+    "images": [
+      "static/uploads/171736_H\u00ecnh \u1ea3nh 7.jpeg"
+    ],
+    "results": [
+      [
+        {
+          "pill_code": "53489",
+          "full_label": "156.jpg",
+          "score": 66.1,
+          "image_path": "/static/database/53489.jpg"
+        },
+        {
+          "pill_code": "378",
+          "full_label": "2744.jpg",
+          "score": 66.04,
+          "image_path": "/static/database/378.jpg"
+        },
+        {
+          "pill_code": "378",
+          "full_label": "00378-3205-01_PART_1_OF_1_CHAL10_SB_B41C5A52.jpg",
+          "score": 57.39,
+          "image_path": "/static/database/378.jpg"
+        }
+      ]
+    ]
+  },
+  {
+    "time": "2026-04-14 17:32:00.451333",
+    "images": [
+      "static/uploads/173200_H\u00ecnh \u1ea3nh 21.jpeg"
+    ],
+    "results": [
+      [
+        {
+          "pill_code": "378",
+          "full_label": "2744.jpg",
+          "score": 75.51,
+          "image_path": "/static/database/378.jpg"
+        },
+        {
+          "pill_code": "53489",
+          "full_label": "156.jpg",
+          "score": 73.93,
+          "image_path": "/static/database/53489.jpg"
+        },
+        {
+          "pill_code": "62037",
+          "full_label": "2506.jpg",
+          "score": 60.23,
+          "image_path": "/static/database/62037.jpg"
+        }
+      ]
+    ]
+  }
+]
